@@ -1,10 +1,38 @@
-logs/
+# Dependencies
 node_modules/
+
+# Build output
 dist/
 out/
+build/
+
+# Platform installers
 *.dmg
 *.AppImage
 *.exe
 *.snap
-/tmp/
+*.deb
+*.rpm
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Temp files
+/tmp/
+*.sock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code / tooling (user-specific)
+.claude/
+.omc/

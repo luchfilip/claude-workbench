@@ -4,6 +4,7 @@
 
 const { spawn } = require('child_process');
 const path = require('path');
+const fs = require('fs');
 
 // ---------------------------------------------------------------------------
 // Resolve paths
@@ -22,6 +23,34 @@ function parseArgs(argv) {
   for (let i = 0; i < args.length; i++) {
     const arg = args[i];
 
+    if (arg === '--help' || arg === '-h') {
+      console.log(`
+Claude Workbench — visual dev environment for Claude Code
+
+Usage:
+  workbench [options]
+
+Options:
+  --cwd <path>        Project directory (default: current directory)
+  --port <number>     Hint port for Claude to use
+  --cdp-port <number> Chrome DevTools Protocol port (default: 9222)
+  -h, --help          Show this help message
+  -v, --version       Show version
+
+Examples:
+  workbench                        Open workbench in current directory
+  workbench --cwd ~/my-project     Open workbench in a specific project
+  workbench --port 3000            Hint a port for Claude
+`);
+      process.exit(0);
+    }
+
+    if (arg === '--version' || arg === '-v') {
+      const pkg = require(path.join(projectRoot, 'package.json'));
+      console.log(`claude-workbench v${pkg.version}`);
+      process.exit(0);
+    }
+
     if (arg.startsWith('--cwd=')) {
       parsed.cwd = arg.slice('--cwd='.length);
     } else if (arg === '--cwd' && args[i + 1]) {
@@ -39,28 +68,47 @@ function parseArgs(argv) {
     }
   }
 
+  // Resolve cwd to absolute path
+  parsed.cwd = path.resolve(parsed.cwd);
+
   return { parsed, passthrough };
 }
 
 const { parsed, passthrough } = parseArgs(process.argv);
 
+// Validate cwd exists
+if (!fs.existsSync(parsed.cwd)) {
+  console.error(`Error: directory does not exist: ${parsed.cwd}`);
+  process.exit(1);
+}
+
 // ---------------------------------------------------------------------------
 // Find the Electron binary
 // ---------------------------------------------------------------------------
 function findElectron() {
-  // Try the project-local electron first
+  // The 'electron' package exports the path to the actual binary
   try {
     const electronPath = require.resolve('electron', { paths: [projectRoot] });
-    // The 'electron' package exports the path to the actual binary
     return require(electronPath);
   } catch (_err) {
     // Fallback: look for the binary in node_modules/.bin
     const binElectron = path.join(projectRoot, 'node_modules', '.bin', 'electron');
-    return binElectron;
+    if (fs.existsSync(binElectron)) {
+      return binElectron;
+    }
+    return null;
   }
 }
 
 const electronBin = findElectron();
+
+if (!electronBin) {
+  console.error(`Error: Electron not found. Try reinstalling:
+
+  npm install -g claude-workbench
+`);
+  process.exit(1);
+}
 
 // ---------------------------------------------------------------------------
 // Build the argument list for Electron
@@ -89,7 +137,13 @@ const child = spawn(electronBin, electronArgs, {
 });
 
 child.on('error', (err) => {
-  console.error(`Failed to start Electron: ${err.message}`);
+  if (err.code === 'ENOENT') {
+    console.error(`Error: Electron binary not found at ${electronBin}
+
+Try reinstalling: npm install -g claude-workbench`);
+  } else {
+    console.error(`Failed to start Electron: ${err.message}`);
+  }
   process.exit(1);
 });
 
