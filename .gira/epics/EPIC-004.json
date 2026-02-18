@@ -1,0 +1,25 @@
+{
+  "created_at": "2026-02-18T14:27:36.812130",
+  "updated_at": "2026-02-18T14:27:36.812152",
+  "id": "EPIC-004",
+  "title": "Browser Pane (BrowserView + CDP)",
+  "description": "BrowserView lifecycle, CDP bridge, console/network buffers, browser toolbar, crash recovery",
+  "status": "draft",
+  "owner": "filipluch@gmail.com",
+  "labels": [],
+  "tickets": [
+    "CW-20",
+    "CW-21",
+    "CW-22",
+    "CW-23",
+    "CW-24",
+    "CW-25",
+    "CW-26",
+    "CW-27"
+  ],
+  "comments": [],
+  "comment_count": 0,
+  "attachments": [],
+  "attachment_count": 0,
+  "custom_fields": {}
+}

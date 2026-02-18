@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-02-18T14:27:32.525380",
+  "updated_at": "2026-02-18T14:27:32.525402",
+  "id": "EPIC-001",
+  "title": "Project Scaffolding & Electron Shell",
+  "description": "Foundation: package.json, Electron entry, preload, renderer shell, split-pane layout, custom titlebar",
+  "status": "draft",
+  "owner": "filipluch@gmail.com",
+  "labels": [],
+  "tickets": [
+    "CW-1",
+    "CW-2",
+    "CW-3",
+    "CW-4",
+    "CW-5",
+    "CW-6",
+    "CW-7",
+    "CW-8",
+    "CW-9"
+  ],
+  "comments": [],
+  "comment_count": 0,
+  "attachments": [],
+  "attachment_count": 0,
+  "custom_fields": {}
+}

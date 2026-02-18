@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-02-18T14:29:03.942023",
+  "updated_at": "2026-02-18T20:53:01.223419Z",
+  "id": "CW-38",
+  "uuid": "66900982-02f3-49f5-a05d-5fb0fe54ec94",
+  "title": "Create bin/cli.js — CLI entry with --cwd, --port, --cdp-port parsing",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-007",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [
+    {
+      "created_at": "2026-02-18T14:52:19.735892",
+      "updated_at": "2026-02-18T14:52:19.735894",
+      "id": "20260218145219-d34068c9",
+      "ticket_id": "CW-38",
+      "author": "filipluch@gmail.com",
+      "content": "Created bin/cli.js with: shebang, --cwd/--port/--cdp-port parsing, electron binary resolution via require('electron'), spawn with stdio inherit, exit code forwarding.",
+      "edited": false,
+      "edit_count": 0,
+      "is_ai_generated": false,
+      "attachments": [],
+      "attachment_count": 0
+    }
+  ],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 1,
+  "order": 0,
+  "custom_fields": {}
+}

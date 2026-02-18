@@ -1,0 +1,460 @@
+/* === CSS Variables === */
+:root {
+  --bg-deepest: #0a0a14;
+  --bg-panel: #0f0f1a;
+  --bg-header: #16162a;
+  --border: #2a2a3e;
+  --text-primary: #e0e0e0;
+  --text-secondary: #8888aa;
+  --accent: #5c6bc0;
+  --success: #66bb6a;
+  --warning: #ffa726;
+  --error: #ef5350;
+
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --font-size-ui: 11px;
+  --font-size-terminal: 13px;
+
+  --titlebar-height: 38px;
+  --header-height: 36px;
+  --tab-strip-height: 32px;
+  --padding: 8px;
+  --padding-lg: 12px;
+  --radius-input: 4px;
+}
+
+/* === Reset === */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-deepest);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* === Titlebar === */
+#titlebar {
+  height: var(--titlebar-height);
+  background: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  -webkit-app-region: drag;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.titlebar-title {
+  flex: 1;
+  text-align: center;
+  font-size: var(--font-size-ui);
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 0 80px;
+}
+
+.titlebar-buttons {
+  display: flex;
+  align-items: center;
+  -webkit-app-region: no-drag;
+  height: 100%;
+}
+
+.titlebar-buttons.left {
+  order: -1;
+  padding-left: var(--padding);
+}
+
+.titlebar-buttons.right {
+  padding-right: var(--padding);
+}
+
+.titlebar-btn {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  margin: 0 4px;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+  transition: opacity 100ms;
+  opacity: 0.8;
+}
+
+.titlebar-btn:hover {
+  opacity: 1;
+}
+
+.titlebar-btn.close {
+  background: var(--error);
+}
+
+.titlebar-btn.minimize {
+  background: var(--warning);
+}
+
+.titlebar-btn.maximize {
+  background: var(--success);
+}
+
+/* Windows/Linux style buttons */
+.titlebar-buttons.right .titlebar-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 0;
+  margin: 0;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+}
+
+.titlebar-buttons.right .titlebar-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.titlebar-buttons.right .titlebar-btn.close:hover {
+  background: var(--error);
+  color: #fff;
+}
+
+/* === Main Content === */
+#main-content {
+  height: calc(100% - var(--titlebar-height));
+  width: 100%;
+  display: flex;
+  overflow: hidden;
+}
+
+/* === Split Pane === */
+.split-pane {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.split-pane.horizontal {
+  flex-direction: row;
+}
+
+.split-pane.vertical {
+  flex-direction: column;
+}
+
+.split-pane-first,
+.split-pane-second {
+  overflow: hidden;
+  position: relative;
+}
+
+.split-pane.horizontal > .split-pane-first,
+.split-pane.horizontal > .split-pane-second {
+  height: 100%;
+}
+
+.split-pane.vertical > .split-pane-first,
+.split-pane.vertical > .split-pane-second {
+  width: 100%;
+}
+
+/* Drag handles */
+.split-pane-handle {
+  flex-shrink: 0;
+  background: var(--border);
+  position: relative;
+  z-index: 10;
+}
+
+.split-pane-handle::after {
+  content: '';
+  position: absolute;
+}
+
+.split-pane.horizontal > .split-pane-handle {
+  width: 1px;
+  cursor: col-resize;
+}
+
+.split-pane.horizontal > .split-pane-handle::after {
+  top: 0;
+  bottom: 0;
+  left: -2px;
+  right: -2px;
+}
+
+.split-pane.vertical > .split-pane-handle {
+  height: 1px;
+  cursor: row-resize;
+}
+
+.split-pane.vertical > .split-pane-handle::after {
+  left: 0;
+  right: 0;
+  top: -2px;
+  bottom: -2px;
+}
+
+.split-pane-handle:hover,
+.split-pane-handle.dragging {
+  background: var(--accent);
+}
+
+/* === Terminal Containers === */
+#primary-terminal {
+  width: 100%;
+  height: 100%;
+  background: var(--bg-deepest);
+}
+
+#primary-terminal .xterm {
+  height: 100%;
+  padding: 4px;
+}
+
+/* === Sub-Terminal Area === */
+.sub-terminal-area {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* === Tab Strip === */
+#tab-strip {
+  height: var(--tab-strip-height);
+  min-height: var(--tab-strip-height);
+  background: var(--bg-header);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0 var(--padding);
+  gap: 2px;
+}
+
+#tab-strip::-webkit-scrollbar {
+  height: 0;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  height: 24px;
+  border-radius: var(--radius-input);
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: var(--font-size-ui);
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  font-family: var(--font-mono);
+  -webkit-app-region: no-drag;
+}
+
+.tab:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.tab.active {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-primary);
+}
+
+.tab-status {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tab-status.running {
+  background: var(--success);
+}
+
+.tab-status.exited-ok {
+  background: var(--text-secondary);
+}
+
+.tab-status.exited-error {
+  background: var(--error);
+}
+
+.tab-close {
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  font-size: 10px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  opacity: 0;
+  background: none;
+  border: none;
+  font-family: var(--font-mono);
+}
+
+.tab:hover .tab-close {
+  opacity: 0.6;
+}
+
+.tab-close:hover {
+  opacity: 1 !important;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* === Sub-Terminal View === */
+#sub-terminal-view {
+  flex: 1;
+  background: var(--bg-deepest);
+  overflow: hidden;
+}
+
+#sub-terminal-view .xterm {
+  height: 100%;
+  padding: 4px;
+}
+
+/* === Browser Toolbar === */
+#browser-toolbar {
+  height: var(--header-height);
+  min-height: var(--header-height);
+  background: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--padding);
+  gap: 6px;
+}
+
+.browser-nav-btn {
+  width: 28px;
+  height: 28px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-input);
+  color: var(--text-secondary);
+  font-size: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  flex-shrink: 0;
+}
+
+.browser-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-primary);
+}
+
+.browser-nav-btn:active {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.browser-url-bar {
+  flex: 1;
+  height: 28px;
+  background: var(--bg-deepest);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-input);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-ui);
+  padding: 0 var(--padding);
+  outline: none;
+}
+
+.browser-url-bar:focus {
+  border-color: var(--accent);
+}
+
+.browser-status-badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: var(--radius-input);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.browser-status-badge.loading {
+  color: var(--warning);
+}
+
+.browser-status-badge.connected {
+  color: var(--success);
+}
+
+/* === Browser Pane === */
+#browser-pane {
+  flex: 1;
+  background: var(--bg-panel);
+  position: relative;
+  overflow: hidden;
+}
+
+.browser-splash {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+/* === Right Column Layout === */
+.right-column {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* === Left Column Layout === */
+.left-column {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* === Selection overlay during drag === */
+.split-pane-dragging {
+  cursor: col-resize !important;
+}
+
+.split-pane-dragging.vertical {
+  cursor: row-resize !important;
+}
+
+.split-pane-dragging iframe,
+.split-pane-dragging webview {
+  pointer-events: none;
+}
+
+/* === Utility === */
+.hidden {
+  display: none !important;
+}

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:27:48.280530",
+  "updated_at": "2026-02-18T20:31:20.066512Z",
+  "id": "CW-1",
+  "uuid": "ceac62da-363c-43fc-92b0-97e2c10102dc",
+  "title": "Initialize package.json with dependencies (electron, xterm, node-pty)",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "critical",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-001",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

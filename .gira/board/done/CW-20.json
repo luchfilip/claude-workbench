@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:29.019472",
+  "updated_at": "2026-02-18T20:41:32.018270Z",
+  "id": "CW-20",
+  "uuid": "b75cba73-a4d9-4703-a77f-09623d077442",
+  "title": "Create src/main/browser-manager.js — BrowserView lifecycle, setBounds",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "critical",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-004",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

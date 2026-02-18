@@ -1,1 +1,10 @@
 logs/
+node_modules/
+dist/
+out/
+*.dmg
+*.AppImage
+*.exe
+*.snap
+/tmp/
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:38.254822",
+  "updated_at": "2026-02-18T20:41:35.239168Z",
+  "id": "CW-26",
+  "uuid": "5033f9ba-0f6b-4753-8900-1cb66fdf0a35",
+  "title": "Implement BrowserView bounds sync (requestAnimationFrame during drag)",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-004",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

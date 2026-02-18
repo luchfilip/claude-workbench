@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:31.557956",
+  "updated_at": "2026-02-18T20:41:33.092341Z",
+  "id": "CW-22",
+  "uuid": "cbb8c475-29b4-46e3-bbbb-0299d19b979f",
+  "title": "Implement console message ring buffer (1K entries) in cdp-bridge",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-004",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

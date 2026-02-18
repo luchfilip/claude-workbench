@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-02-18T14:27:41.392648",
+  "updated_at": "2026-02-18T14:27:41.392670",
+  "id": "EPIC-007",
+  "title": "CLI Launcher & Packaging",
+  "description": "CLI entry, single-instance lock, electron-builder config, platform launchers",
+  "status": "draft",
+  "owner": "filipluch@gmail.com",
+  "labels": [],
+  "tickets": [
+    "CW-38",
+    "CW-39",
+    "CW-40",
+    "CW-41"
+  ],
+  "comments": [],
+  "comment_count": 0,
+  "attachments": [],
+  "attachment_count": 0,
+  "custom_fields": {}
+}

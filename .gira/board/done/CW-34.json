@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:54.008884",
+  "updated_at": "2026-02-18T20:46:51.633523Z",
+  "id": "CW-34",
+  "uuid": "de50827f-cb92-40bd-8fdf-069e6e84e38b",
+  "title": "Integrate Claude Code launch — primary PTY with --mcp-config and env vars",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "critical",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-005",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

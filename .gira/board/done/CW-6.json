@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:27:55.879803",
+  "updated_at": "2026-02-18T20:34:11.732175Z",
+  "id": "CW-6",
+  "uuid": "a85ee93d-7de2-48eb-bfb1-098e1cbc73bd",
+  "title": "Create src/renderer/title-bar.js — custom window chrome",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-001",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

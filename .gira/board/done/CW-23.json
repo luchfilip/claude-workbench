@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:33.803993",
+  "updated_at": "2026-02-18T20:41:33.635089Z",
+  "id": "CW-23",
+  "uuid": "5b79f3a1-29a4-42fa-9a1d-6b41f10f076d",
+  "title": "Implement network request ring buffer (500 entries, correlation) in cdp-bridge",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-004",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

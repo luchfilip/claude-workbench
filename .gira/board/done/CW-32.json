@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:51.306696",
+  "updated_at": "2026-02-18T20:46:47.834238Z",
+  "id": "CW-32",
+  "uuid": "92ee5741-7f55-4286-aa69-c365afa3543a",
+  "title": "Implement browser_console, browser_network, browser_evaluate",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "critical",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-005",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

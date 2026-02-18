@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-02-18T14:29:08.780742",
+  "updated_at": "2026-02-18T20:52:26.479267Z",
+  "id": "CW-41",
+  "uuid": "4101d261-5216-4514-b355-a3d63cdedb31",
+  "title": "Create platform-specific CLI launcher scripts",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "medium",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-007",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [
+    {
+      "created_at": "2026-02-18T14:52:20.816655",
+      "updated_at": "2026-02-18T14:52:20.816656",
+      "id": "20260218145220-5fdbe597",
+      "ticket_id": "CW-41",
+      "author": "filipluch@gmail.com",
+      "content": "Created scripts/launcher-macos.sh (open -a with --args) and scripts/launcher-linux.sh (direct binary invocation). Both pass --cwd=$(pwd) and forward all extra args. Made executable with chmod +x.",
+      "edited": false,
+      "edit_count": 0,
+      "is_ai_generated": false,
+      "attachments": [],
+      "attachment_count": 0
+    }
+  ],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 1,
+  "order": 0,
+  "custom_fields": {}
+}

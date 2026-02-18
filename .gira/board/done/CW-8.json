@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:27:58.346089",
+  "updated_at": "2026-02-18T20:34:12.804070Z",
+  "id": "CW-8",
+  "uuid": "85fdda56-827b-4088-ac23-0fdb245a2f18",
+  "title": "Create src/renderer/split-pane.js — draggable split pane component",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-001",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

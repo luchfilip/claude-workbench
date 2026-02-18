@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-02-18T14:27:38.516492",
+  "updated_at": "2026-02-18T14:27:38.516519",
+  "id": "EPIC-005",
+  "title": "MCP Server & Tool Implementation",
+  "description": "MCP stdio server, 12 tools (terminal_* + browser_*), config writer, Claude Code integration",
+  "status": "draft",
+  "owner": "filipluch@gmail.com",
+  "labels": [],
+  "tickets": [
+    "CW-28",
+    "CW-29",
+    "CW-30",
+    "CW-31",
+    "CW-32",
+    "CW-33",
+    "CW-34"
+  ],
+  "comments": [],
+  "comment_count": 0,
+  "attachments": [],
+  "attachment_count": 0,
+  "custom_fields": {}
+}

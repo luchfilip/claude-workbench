@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:19.016077",
+  "updated_at": "2026-02-18T20:41:30.355476Z",
+  "id": "CW-17",
+  "uuid": "3e855afe-f098-48ea-8d81-71d16028e868",
+  "title": "Implement sub-terminal vertical split (collapsible primary/sub area)",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-003",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:39.876601",
+  "updated_at": "2026-02-18T20:41:35.754465Z",
+  "id": "CW-27",
+  "uuid": "64035983-e06f-4ddb-b89e-ca4ac3ad611d",
+  "title": "Implement BrowserView crash recovery — destroy, recreate, re-attach CDP",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "medium",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-004",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

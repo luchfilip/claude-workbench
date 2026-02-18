@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:27:34.112535",
+  "updated_at": "2026-02-18T14:27:34.112558",
+  "id": "EPIC-002",
+  "title": "Terminal System (PTY + Primary Terminal)",
+  "description": "PTY manager, xterm.js primary terminal, IPC wiring, crash recovery, ring buffer",
+  "status": "draft",
+  "owner": "filipluch@gmail.com",
+  "labels": [],
+  "tickets": [
+    "CW-10",
+    "CW-11",
+    "CW-12",
+    "CW-13",
+    "CW-14"
+  ],
+  "comments": [],
+  "comment_count": 0,
+  "attachments": [],
+  "attachment_count": 0,
+  "custom_fields": {}
+}

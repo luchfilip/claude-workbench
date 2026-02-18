@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:45.753215",
+  "updated_at": "2026-02-18T20:46:42.076101Z",
+  "id": "CW-28",
+  "uuid": "6e9cf171-2059-4517-9bbc-a33172338410",
+  "title": "Create src/main/mcp-server.js — MCP stdio protocol, IPC client to main",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "critical",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-005",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

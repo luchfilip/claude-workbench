@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>Claude Workbench</title>
+  <link rel="stylesheet" href="../../node_modules/@xterm/xterm/css/xterm.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="titlebar"></div>
+  <div id="main-content"></div>
+
+  <!-- xterm.js UMD bundles -->
+  <script src="../../node_modules/@xterm/xterm/lib/xterm.js"></script>
+  <script src="../../node_modules/@xterm/addon-fit/lib/addon-fit.js"></script>
+  <script src="../../node_modules/@xterm/addon-webgl/lib/addon-webgl.js"></script>
+  <script src="../../node_modules/@xterm/addon-web-links/lib/addon-web-links.js"></script>
+
+  <!-- UI components -->
+  <script src="split-pane.js"></script>
+  <script src="title-bar.js"></script>
+  <script src="terminal-primary.js"></script>
+  <script src="terminal-tabs.js"></script>
+  <script src="browser-toolbar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

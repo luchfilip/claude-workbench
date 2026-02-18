@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:55.343406",
+  "updated_at": "2026-02-18T20:52:23.129603Z",
+  "id": "CW-35",
+  "uuid": "ccb1bbcb-36a1-4189-b767-2586ba2ccc65",
+  "title": "Implement all keyboard shortcuts (Cmd+1/2/3, Cmd+Shift+brackets, Cmd+R, etc.)",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-006",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

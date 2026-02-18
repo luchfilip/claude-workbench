@@ -1,4 +1,5 @@
 {
-  "next_ticket_number": 1,
-  "active_sprint": null
+  "next_ticket_number": 42,
+  "active_sprint": null,
+  "next_epic_number": 8
 }

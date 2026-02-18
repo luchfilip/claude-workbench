@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Workbench</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #0a0a14;
+      color: #e0e0e0;
+      font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', monospace;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .splash {
+      text-align: center;
+      user-select: none;
+    }
+
+    .line {
+      width: 48px;
+      height: 2px;
+      background: #5c6bc0;
+      margin: 0 auto 20px;
+    }
+
+    .text {
+      font-size: 13px;
+      color: #8888aa;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+  <div class="splash">
+    <div class="line"></div>
+    <div class="text">Waiting for Claude...</div>
+  </div>
+</body>
+</html>

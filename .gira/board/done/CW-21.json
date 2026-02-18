@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:30.279797",
+  "updated_at": "2026-02-18T20:41:32.578082Z",
+  "id": "CW-21",
+  "uuid": "6a1ef9f5-1f9a-4d83-b34b-700586c6d80d",
+  "title": "Create src/main/cdp-bridge.js — CDP debugger attach, domain enable, event routing",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "critical",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-004",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

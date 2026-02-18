@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:27:52.523477",
+  "updated_at": "2026-02-18T20:34:10.410523Z",
+  "id": "CW-4",
+  "uuid": "9ff8aafe-20ca-4385-b10f-1dbca8c351b4",
+  "title": "Create src/preload.js — context bridge exposing IPC channels",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "critical",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-001",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:12.005944",
+  "updated_at": "2026-02-18T20:41:28.289654Z",
+  "id": "CW-13",
+  "uuid": "5b85b014-480e-4c1a-ad67-a3ad50590f2b",
+  "title": "Implement primary PTY crash recovery (exit message, Enter to restart)",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-002",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

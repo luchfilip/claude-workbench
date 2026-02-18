@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:52.581556",
+  "updated_at": "2026-02-18T20:46:49.871601Z",
+  "id": "CW-33",
+  "uuid": "acfa4e4a-4cbd-42fd-9224-869002da5f8b",
+  "title": "Implement MCP server crash recovery — auto-restart, IPC re-establish",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "medium",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-005",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}

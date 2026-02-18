@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-02-18T14:28:14.201221",
+  "updated_at": "2026-02-18T20:41:28.788256Z",
+  "id": "CW-14",
+  "uuid": "991b50a5-3c25-479a-883d-dcacd6f84f36",
+  "title": "Implement ring buffer utility (10K lines, ANSI stripping for MCP reads)",
+  "description": "",
+  "status": "done",
+  "type": "task",
+  "priority": "high",
+  "labels": [],
+  "reporter": "filipluch@gmail.com",
+  "epic_id": "EPIC-002",
+  "blocked_by": [],
+  "blocks": [],
+  "comments": [],
+  "attachments": [],
+  "attachment_count": 0,
+  "comment_count": 0,
+  "order": 0,
+  "custom_fields": {}
+}
