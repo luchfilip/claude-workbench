@@ -25,13 +25,13 @@
     "ai",
     "developer-tools"
   ],
-  "homepage": "https://github.com/nicobailon/claude-workbench",
+  "homepage": "https://github.com/luchfilip/claude-workbench",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nicobailon/claude-workbench.git"
+    "url": "https://github.com/luchfilip/claude-workbench.git"
   },
   "bugs": {
-    "url": "https://github.com/nicobailon/claude-workbench/issues"
+    "url": "https://github.com/luchfilip/claude-workbench/issues"
   },
   "author": "",
   "license": "MIT",
