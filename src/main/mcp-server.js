@@ -235,7 +235,7 @@ function connectIpc() {
       }
       pendingIpc.clear();
 
-      if (wasConnected && !shuttingDown) {
+      if (!shuttingDown) {
         scheduleReconnect();
       }
     });
